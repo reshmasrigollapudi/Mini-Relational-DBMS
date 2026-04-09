@@ -1,0 +1,25 @@
+# Ignore compiled object files
+*.o
+*.obj
+
+# Ignore compiled binaries and common outputs
+minirel
+qutest
+qutestHJ
+qutestNL
+qutestSM
+*.out
+a.out
+
+# Ignore parser generated files (if you prefer to regenerate them)
+parser/*.o
+parser/y.tab.c
+parser/y.tab.h
+parser/scan.o
+
+# Editor / OS files
+.DS_Store
+*~
+
+# Ignore logs
+*.log
